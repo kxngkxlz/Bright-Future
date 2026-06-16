@@ -1,0 +1,70 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+.NavigationLinks{
+    display: flex;
+    justify-content: space-around;
+    position: sticky;
+    text-decoration: none;
+    gap: 5em;
+    align-items: center;
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    background-color: gray;
+    height: 11vh;
+    position: sticky;
+    top: 0%;
+    justify-content: space-between;
+    gap: 5px;
+    padding-left: 3em;
+    padding-right: 3em;
+}
+span{
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+}
+a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+.logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 2em;
+    align-items: center;
+    text-transform: uppercase;
+}
+a:hover{
+    text-decoration: line-through;
+}
+#HOME{
+    height:100vh;
+    width: 100%;
+    background-color: rgb(229, 240, 240);
+}
+#ABOUT{
+    height:100vh;
+    width: 100%;
+    background-color: aqua;
+}
+#COURSES{
+    height:100vh;
+    width: 100%;
+    background-color: rgb(148, 219, 152);
+}
+#STUDENTS{
+    height:100vh;
+    width: 100%;
+    background-color: rgb(215, 245, 83);
+}
+#CONTACT{
+    height:100vh;
+    width: 100%;
+    background-color: rgb(223, 167, 116);
+}
